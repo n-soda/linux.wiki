@@ -19,11 +19,11 @@ this repository also contains pre-2.4.15 releases, because this is cloned from t
     * https://github.com/heesub/tglx
     * https://github.com/n-soda/linux/tree/tglx-bitkeeper
 
-* 2.4 releases since 2.4.32
+* 2.4 maintenance releases (since 2.4.32)
 
     git://git.kernel.org/pub/scm/linux/kernel/git/wtarreau/linux-2.4.git
 
-* 2.6/3.x stable kernels (since 2.6.12-rc2)
+* 2.6/3.x stable releases (since 2.6.12-rc2)
 
     git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable
 
