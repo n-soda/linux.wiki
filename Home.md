@@ -1,0 +1,34 @@
+# linux 2.4-history
+
+## What is this?
+
+this repository contains the release images since linux-2.4.15 until linux-2.4.31, created from the release tarballs.
+
+this repository also contains pre-2.4.15 releases, because this is cloned from the Linux BitKeeper repository below.
+
+## Other repositories
+
+* pre BitKeeper repository (since Linux-0.10 until 2.4.0-prerelease)
+
+    git://repo.or.cz/davej-history.git
+
+* BitKeeper repository (since Linux-2.4.0 until 2.4.15, and since 2.5.0 until 2.6.12-rc2)
+
+    git://git.kernel.org/pub/scm/linux/kernel/git/tglx/history.git
+    or, https://github.com/heesub/tglx
+
+* 2.4 releases since 2.4.32
+
+    git://git.kernel.org/pub/scm/linux/kernel/git/wtarreau/linux-2.4.git
+
+* 2.6/3.x stable kernels (since 2.6.12-rc2)
+
+    git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable
+
+* mainline kernel (since 2.6.12-rc2)
+
+    git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
+
+* RHEL kernels
+
+    https://oss.oracle.com/projects/RedPatch/
