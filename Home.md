@@ -14,8 +14,10 @@ this repository also contains pre-2.4.15 releases, because this is cloned from t
 
 * BitKeeper repository (since Linux-2.4.0 until 2.4.15, and since 2.5.0 until 2.6.12-rc2)
 
-    git://git.kernel.org/pub/scm/linux/kernel/git/tglx/history.git
-    or, https://github.com/heesub/tglx
+    all of the followings are same:
+    * git://git.kernel.org/pub/scm/linux/kernel/git/tglx/history.git
+    * https://github.com/heesub/tglx
+    * https://github.com/n-soda/linux/tree/tglx-bitkeeper
 
 * 2.4 releases since 2.4.32
 
