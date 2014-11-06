@@ -2,9 +2,10 @@
 
 ## What is this?
 
-this repository contains the release images since linux-2.4.15 until linux-2.4.31, created from the release tarballs.
+this repository contains linux-2.4.16 until linux-2.4.31, which were created from the release tarballs, with [tags](https://github.com/n-soda/linux/tags).
 
-this repository also contains pre-2.4.15 releases, because this is cloned from the Linux BitKeeper repository below.
+this repository also contains releases before 2.4.15, because this is cloned from the Linux BitKeeper repository below.
+Unlike original tglx's repository, this repository includes [tags for 2.4 releases](https://github.com/n-soda/linux/tags) as well.
 
 ## Other repositories
 
