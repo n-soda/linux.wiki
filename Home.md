@@ -46,7 +46,7 @@ But unlike original tglx's repository, this repository includes
 * wtarreau's 2.4 maintenance releases (since [Linux-2.4.32](https://github.com/n-soda/linux/releases/tag/v2.4.32))
     * git://git.kernel.org/pub/scm/linux/kernel/git/wtarreau/linux-2.4.git
     * https://github.com/n-soda/linux/tree/2.4-wtarreau
-* 2.6/3.x stable releases (since Linux-2.6.12-rc2)
+* stable releases (since Linux-2.6.12-rc2)
     * git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable
 * mainline kernel (since [Linux-2.6.12-rc2](https://github.com/torvalds/linux/releases/tag/v2.6.12-rc2))
     * git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
